@@ -1,6 +1,6 @@
 <a href="https://brianmuenzenmeyer.com"><img src="assets/hero.png" alt="Brian Muenzenmeyer. Community builder. Engineer. Bald guy. Node.js website maintainer and author of Approachable Open Source. Dithered greyscale banner with falling Tetris pieces." width="100%"></a>
 
-**Principal Front End Engineer** · Open Source & Program Management
+**Distinguished Engineer** · Front End · Leadership · Open Source Program Management & Strategy
 
 [Book](https://approachableopensource.com) · [Newsletter](https://approachableopensource.com/news/) · [Gorilla](https://gorilla.tube) · [Open Source](https://brianmuenzenmeyer.com/hubs/opensource/) · [Blog](https://brianmuenzenmeyer.com/blog) · [Press](https://brianmuenzenmeyer.com/hubs/press)
 
