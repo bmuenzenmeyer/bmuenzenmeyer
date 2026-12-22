@@ -63,7 +63,7 @@ My proudest moments are the new contributors, the Grace Hopper hackathon attende
 <a href="https://brianmuenzenmeyer.com"><img src="https://brianmuenzenmeyer.com/img/dither-dist/54901754654_dee33ea2cf_o_ejip6b_c_scale,w_1400-bayer-8x3.png" alt="Brian Muenzenmeyer speaking at All Things Open, with a dithered effect and procedurally generated Tetris blocks overlaid" width="100%"></a>
 <sub>Photo CC BY-NC-SA 4.0 <a href="https://www.flickr.com/photos/allthingsopen/54901754654/">All Things Open</a></sub>
 
-Brian is a Principal Engineer active in the open source community. A father of four boys, he juggles roles like developer, bald curmudgeon, and coffee drinker. He maintains the [Node.js website](https://nodejs.org), organizes Grace Hopper hackathons, and has been published in top web design outlets and podcasts. He and his wife Megan run a [small business](https://sweetloveadornments.com) rooted in warranty-voiding laser maintenance. Open source has opened countless doors for him, and it can for you, too!
+Brian is a Distinguished Engineer active in the open source community. A father of four boys, he juggles roles like developer, bald curmudgeon, and coffee drinker. He maintains the [Node.js website](https://nodejs.org), organizes Grace Hopper hackathons, and has been published in top web design outlets and podcasts. He and his wife Megan run a [small business](https://sweetloveadornments.com) rooted in warranty-voiding laser maintenance. Open source has opened countless doors for him, and it can for you, too!
 
 <details>
 <summary><strong>The long version</strong></summary>
